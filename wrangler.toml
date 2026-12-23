@@ -1,8 +1,10 @@
-﻿name = "jasna-ltx"
+name = "jasna-ltx"
 compatibility_date = "2026-11-20"
 pages_build_output_dir = "."
 
-[[kv_namespaces]]
-binding = "LTX_KV"
-id = "a803c3a1aed942e8b8435b6eb73765e3"
-preview_id = "3f268458897b4565a971a6f0d69a3848"
+# LTX_KV 需要绑定到你自己 Cloudflare 账号下的 KV namespace，不能使用原作者的 ID。
+# 在 Cloudflare 创建 KV namespace 后，填入自己的命名空间 ID，并取消下面几行注释：
+# [[kv_namespaces]]
+# binding = "LTX_KV"
+# id = "<YOUR_KV_NAMESPACE_ID>"
+# preview_id = "<YOUR_KV_PREVIEW_NAMESPACE_ID>"
